@@ -1,0 +1,31 @@
+.companies-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  /* background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);  */
+  background-color: #fff;
+  color: black;
+}
+
+.companies-title {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  font-family: 'Montserrat', sans-serif;
+  color: black;
+}
+
+/* Adjustments for the LogoLoop component within this section */
+.companies-section .logoloop {
+  /* Override default logoloop fadeOutColor if needed, but it's set in JSX */
+}
+
+.companies-section .logoloop__item img {
+  /* filter: brightness(0) invert(1); */ /* Make logos white for dark background */
+  /* opacity: 0.8; */ /* Subtle transparency */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .companies-title {
+    font-size: 2rem;
+  }
+}
